@@ -1,0 +1,124 @@
+
+
+header {
+    background-color: #1F2A5A;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    text-decoration: double;
+    margin-bottom: 0%;
+    margin-left: 4px;
+}
+
+img{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+}
+
+
+main{
+    background-color: #1F2A5A;
+    color: white;
+    margin-top: 0%;
+}
+
+.intro {
+    width: 100%;
+    display: flex;
+    text-align: left;
+    margin-top: 0%;
+}
+
+/* about me */
+.box-me {
+    height: 200px;
+    width : 250px;
+    background-color: #f5f5dc;
+    color: hsl(0, 8%, 15%);
+    border: 2px dotted black;
+    margin: 15px 100px 15px 4px ;
+}
+
+.box-edu {
+    height: 200px;
+    width : 250px;
+    background-color: #f5f5dc;
+    color: hsl(0, 8%, 15%);
+    border: 2px dotted black;
+     margin: 15px 100px 15px 4px ;
+}
+
+.box-skills {
+    height: 200px;
+    width : 250px;
+    background-color: #f5f5dc;
+    color: hsl(0, 8%, 15%);
+    border: 2px dotted black;
+     margin: 15px 100px 15px 4px ;
+}
+
+.box-more {
+    height: 200px;
+    width : 250px;
+    background-color: #f5f5dc;
+    color: hsl(0, 8%, 15%);
+    border: 2px dotted black;
+     margin: 15px 100px 15px 4px ;
+}
+
+.work {
+    height: 200px;
+    width : 250px;
+    background-color: #f5f5dc;
+    color: hsl(0, 8%, 15%);
+    border: 2px dotted black;
+     margin: 15px 100px 15px 4px ;
+}
+
+.goals {
+    height: 300px;
+    width : 250px;
+    background-color: #f5f5dc;
+    color: hsl(0, 8%, 15%);
+    border: 2px dotted black;
+     margin: 15px 100px 15px 4px ;
+}
+
+.hobbies {
+    height: 200px;
+    width : 250px;
+    background-color: #f5f5dc;
+    color: hsl(0, 8%, 15%);
+    border: 2px dotted black;
+    margin: 10px 100px 15px 4px ;
+}
+
+.connect {
+    height: 200px;
+    width : 250px;
+    background-color: #f5f5dc;
+    color: hsl(0, 8%, 15%);
+    border: 2px dotted black;
+     margin: 10px 100px 15px 4px ;
+}
+
+.connect a {
+    color: #007BFF;
+}
+
+.info {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 100px;
+}
+
+footer {
+    background-color: #1F2A5A;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: double;
+}
+
+.card:hover {
+    color: azure;
+}
