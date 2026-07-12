@@ -1,32 +1,48 @@
 # About Me Portfolio
 
-This is my first HTML project created after learning the fundamentals of HTML.
+A personal portfolio website built using HTML and CSS to showcase my background, skills, education, projects, interests, and career goals.
 
-## About the Project
+## Features
 
-This portfolio website introduces:
-
-- My background
-- Education
-- Skills
-- Career goals
-- Learning journey
-- Interests
-- Contact information
+- Personal Introduction
+- Education Section
+- Skills and Learning Journey
+- Career Goals
+- Projects Showcase
+- Contact Information
+- Responsive Layout
+- CSS Styling and Design
 
 ## Technologies Used
 
 - HTML5
+- CSS3
+
+## What I Learned
+
+Through this project, I practiced:
+
+- HTML page structure
+- Semantic tags
+- Lists and links
+- Images
+- CSS styling
+- Colors and typography
+- Flexbox
+- Layout design
+- Organizing project files
 
 ## Future Improvements
 
-- Add CSS styling
-- Improve layout and design
-- Add responsive design
-- Create additional project pages
+- Add JavaScript functionality
+- Improve responsiveness for mobile devices
+- Add animations and hover effects
+- Create a complete multi-page portfolio website
 
 ## Author
 
-Upasna Singh
+**Upasna Singh**
 
 Aspiring BTech CSE (Data Science) Student
+
+Learning Web Development, AI Tools, and Programming one step at a time. 🚀
